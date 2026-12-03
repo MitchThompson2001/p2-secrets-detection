@@ -1,0 +1,9 @@
+[
+  {
+    "Description": "Identified a pattern that may be an AWS access key.",
+    "StartLine": 2,
+    "File": "tests/fixtures/leaked.env",
+    "Commit": "abc123def4567890",
+    "RuleID": "aws-access-token"
+  }
+]

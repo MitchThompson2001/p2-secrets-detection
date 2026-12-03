@@ -1,0 +1,4 @@
+title = "strict fixture scan"
+
+[extend]
+useDefault = true

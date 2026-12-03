@@ -1,0 +1,14 @@
+{
+  "incident_id": "INC-000",
+  "credential_type": "aws_access_key",
+  "detected_at": "2026-01-01T00:00:00Z",
+  "steps": {
+    "revoke": {"actor": "", "completed_at": "", "evidence": ""},
+    "scope": {"actor": "", "completed_at": "", "evidence": ""},
+    "rotate": {"actor": "", "completed_at": "", "evidence": ""},
+    "purge": {"actor": "", "completed_at": "", "evidence": ""},
+    "verify": {"actor": "", "completed_at": "", "evidence": ""},
+    "audit": {"actor": "", "completed_at": "", "evidence": ""},
+    "prevent": {"actor": "", "completed_at": "", "evidence": ""}
+  }
+}

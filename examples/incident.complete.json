@@ -1,0 +1,42 @@
+{
+  "incident_id": "INC-1042",
+  "credential_type": "aws_access_key",
+  "detected_at": "2026-12-02T15:00:00Z",
+  "steps": {
+    "revoke": {
+      "actor": "oncall",
+      "completed_at": "2026-12-02T15:05:00Z",
+      "evidence": "IAM access key disabled; ticket SEC-1042"
+    },
+    "scope": {
+      "actor": "oncall",
+      "completed_at": "2026-12-02T15:20:00Z",
+      "evidence": "Exposure limited to main commit and one Actions run"
+    },
+    "rotate": {
+      "actor": "oncall",
+      "completed_at": "2026-12-02T15:30:00Z",
+      "evidence": "Replacement stored in the team secret manager"
+    },
+    "purge": {
+      "actor": "oncall",
+      "completed_at": "2026-12-02T16:00:00Z",
+      "evidence": "filter-repo rewrite pushed after clone holders were notified"
+    },
+    "verify": {
+      "actor": "oncall",
+      "completed_at": "2026-12-02T16:20:00Z",
+      "evidence": "gitleaks detect on rewritten main returned no findings"
+    },
+    "audit": {
+      "actor": "oncall",
+      "completed_at": "2026-12-02T16:25:00Z",
+      "evidence": "Audit events appended and copied to ticket SEC-1042"
+    },
+    "prevent": {
+      "actor": "oncall",
+      "completed_at": "2026-12-02T16:30:00Z",
+      "evidence": "pre-commit hook installed and Gitleaks required on main"
+    }
+  }
+}

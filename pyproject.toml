@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "p2-secrets-detection"
+version = "0.1.0"
+description = "Shift-left secret detection with Gitleaks, pre-commit, pull-request scans, and a rotation playbook."
+readme = "README.md"
+requires-python = ">=3.11"
+keywords = ["gitleaks", "secrets", "pre-commit", "security"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pre-commit>=4",
+]
+
+[project.scripts]
+secretsguard = "secretsguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
